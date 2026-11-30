@@ -14,8 +14,11 @@ Documentación integral del entorno de desarrollo para **Odoo 18** utilizando Do
 
 ## Enlaces y Recursos de Referencia
 
-* [Material y Recursos del Proyecto (Google Drive)](https://drive.google.com/file/d/1S48aZfGXiQl1e24Bi2MvlXFyJK9WtkN-/view)
-* [Documentación Oficial de Odoo 18 - Módulos](https://www.odoo.com/documentation/18.0/es_419/developer/reference/backend/module.html)
+<div align="center">
+  <a href="https://drive.google.com/file/d/1S48aZfGXiQl1e24Bi2MvlXFyJK9WtkN-/view" target="_blank"><img src="https://img.shields.io/badge/Material_y_Recursos_del_Proyecto-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Material y Recursos del Proyecto (Google Drive)"></a>
+  &nbsp;
+  <a href="https://www.odoo.com/documentation/18.0/es_419/developer/reference/backend/module.html" target="_blank"><img src="https://img.shields.io/badge/Documentación_Oficial_Odoo_18_--_Módulos-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Documentación Oficial de Odoo 18 - Módulos"></a>
+</div>
 
 ---
 
