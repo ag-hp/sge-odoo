@@ -1,6 +1,12 @@
 <img width="3926" height="408" alt="banner-odoo" src="https://github.com/user-attachments/assets/72dcc414-1949-414e-b13b-e25f2d8d73b8" />
 
-[![Odoo ERP](https://img.shields.io/badge/Odoo_18-ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white)](https://www.uriroig.es/blog/odoo-erp-opiniones)
+<div align="center">
+  <a href="https://www.odoo.com/es" target="_blank"><img src="https://img.shields.io/badge/Odoo-875A7B?style=flat&logo=odoo&logoColor=white" alt="Página oficial de Odoo"></a>
+  &nbsp;
+  <a href="https://www.odoo.com/es/app/crm" target="_blank"><img src="https://img.shields.io/badge/ERP_%26_CRM-333333?style=flat&logo=odoo&logoColor=white" alt="Odoo ERP y CRM"></a>
+  &nbsp;
+  <a href="https://hub.docker.com/_/odoo" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Odoo en Docker Hub"></a>
+</div>
 
 # Guía Completa: Despliegue de Odoo 18, Módulos y Control de Versiones (Git)
 
