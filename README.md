@@ -1,4 +1,4 @@
-<img width="1600" height="900" alt="odoo-erp-opiniones" src="https://github.com/user-attachments/assets/5e57609e-5d68-4e8c-a2ff-2cb29cc0a413" />
+<img width="3926" height="408" alt="banner-odoo" src="https://github.com/user-attachments/assets/72dcc414-1949-414e-b13b-e25f2d8d73b8" />
 
 [![Odoo ERP](https://img.shields.io/badge/Odoo_18-ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white)](https://www.uriroig.es/blog/odoo-erp-opiniones)
 
