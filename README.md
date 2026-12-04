@@ -2,14 +2,10 @@
 
 <div align="center">
   <a href="https://www.odoo.com/es" target="_blank"><img src="https://img.shields.io/badge/Odoo-875A7B?style=for-the-badge&logo=odoo&logoColor=white" alt="Página oficial de Odoo"></a>
-  &nbsp;
   <a href="https://hub.docker.com/_/odoo" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Odoo en Docker Hub"></a>
-  <br><br>
+    <a href="https://addons.mozilla.org/es-ES/firefox/addon/odoo-debug/" target="_blank"><img src="https://img.shields.io/badge/Odoo_Debug-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Extensión Odoo Debug para Firefox"></a>
   <a href="https://drive.google.com/file/d/1S48aZfGXiQl1e24Bi2MvlXFyJK9WtkN-/view" target="_blank"><img src="https://img.shields.io/badge/Material_/_Recursos-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Material y Recursos del Proyecto (Google Drive)"></a>
-  &nbsp;
   <a href="https://www.odoo.com/documentation/18.0/es_419/developer/reference/backend/module.html" target="_blank"><img src="https://img.shields.io/badge/Documentación_Oficial_Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Documentación Oficial de Odoo 18 - Módulos"></a>
-  &nbsp;
-  <a href="https://addons.mozilla.org/es-ES/firefox/addon/odoo-debug/" target="_blank"><img src="https://img.shields.io/badge/Odoo_Debug-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Extensión Odoo Debug para Firefox"></a>
 </div>
 
 ---
