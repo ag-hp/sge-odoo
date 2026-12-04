@@ -1,0 +1,16 @@
+<odoo>
+    <menuitem
+        id="grades_manager_menu"
+        name="Grades Manager"
+        sequence="10"/>
+    <menuitem
+        id="grades_course_menu"
+        parent="grades_manager_menu"
+        name="Course"
+        sequence="20"/>
+    <menuitem
+        id="teacher_menu"
+        name="Teacher"
+        parent="grades_manager_menu"
+        sequence="30"/>
+</odoo>
