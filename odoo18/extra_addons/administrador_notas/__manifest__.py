@@ -13,7 +13,8 @@
         'base',
     ],
     'data': [
-        'security/ir.model.access.csv'
+        'security/ir.model.access.csv',
+        'views/grades_manager_menu'
         # 'views/views.xml',
     ],
     'installable': True,
