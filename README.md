@@ -9,7 +9,7 @@
   &nbsp;
   <a href="https://www.odoo.com/documentation/18.0/es_419/developer/reference/backend/module.html" target="_blank"><img src="https://img.shields.io/badge/Documentación_Oficial_Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Documentación Oficial de Odoo 18 - Módulos"></a>
   &nbsp;
-  <a href="https://addons.mozilla.org/es-ES/firefox/addon/odoo-debug/" target="_blank"><img src="https://img.shields.io/badge/Extensión_Odoo_Debug-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Extensión Odoo Debug para Firefox"></a>
+  <a href="https://addons.mozilla.org/es-ES/firefox/addon/odoo-debug/" target="_blank"><img src="https://img.shields.io/badge/Odoo_Debug-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Extensión Odoo Debug para Firefox"></a>
 </div>
 
 ---
