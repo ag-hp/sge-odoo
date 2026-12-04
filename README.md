@@ -1,25 +1,17 @@
 <img width="3926" height="408" alt="banner-odoo" src="https://github.com/user-attachments/assets/72dcc414-1949-414e-b13b-e25f2d8d73b8" />
 
 <div align="center">
-  <a href="https://www.odoo.com/es" target="_blank"><img src="https://img.shields.io/badge/Odoo-875A7B?style=flat&logo=odoo&logoColor=white" alt="Página oficial de Odoo"></a>
+  <a href="https://www.odoo.com/es" target="_blank"><img src="https://img.shields.io/badge/Odoo-875A7B?style=for-the-badge&logo=odoo&logoColor=white" alt="Página oficial de Odoo"></a>
   &nbsp;
-  <a href="https://www.odoo.com/es/app/crm" target="_blank"><img src="https://img.shields.io/badge/ERP_%26_CRM-333333?style=flat&logo=odoo&logoColor=white" alt="Odoo ERP y CRM"></a>
-  &nbsp;
-  <a href="https://hub.docker.com/_/odoo" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Odoo en Docker Hub"></a>
-</div>
-
-# Guía Completa: Despliegue de Odoo 18, Módulos y Control de Versiones (Git)
-
-Documentación integral del entorno de desarrollo para **Odoo 18** utilizando Docker, estructura de módulos personalizados y flujo de trabajo con GitHub.
-
-## Enlaces y Recursos de Referencia
-<div align="center">
+  <a href="https://hub.docker.com/_/odoo" target="_blank"><img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Odoo en Docker Hub"></a>
+  <br><br>
   <a href="https://drive.google.com/file/d/1S48aZfGXiQl1e24Bi2MvlXFyJK9WtkN-/view" target="_blank"><img src="https://img.shields.io/badge/Material_/_Recursos-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Material y Recursos del Proyecto (Google Drive)"></a>
   &nbsp;
   <a href="https://www.odoo.com/documentation/18.0/es_419/developer/reference/backend/module.html" target="_blank"><img src="https://img.shields.io/badge/Documentación_Oficial_Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Documentación Oficial de Odoo 18 - Módulos"></a>
   &nbsp;
   <a href="https://addons.mozilla.org/es-ES/firefox/addon/odoo-debug/" target="_blank"><img src="https://img.shields.io/badge/Extensión_Odoo_Debug-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Extensión Odoo Debug para Firefox"></a>
 </div>
+
 ---
 
 ## Estructura del Proyecto
